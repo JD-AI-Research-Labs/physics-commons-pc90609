@@ -1,0 +1,7 @@
+q=2 s=2 N=19  j=4 ratios for n=1,4: 3.999622, 5.050803  n=2,3 at r=1: 2.140085, 3.466178
+q=2 s=2 N=20  j=4 ratios for n=1,4: 3.998782, 4.950143  n=2,3 at r=1: 2.129481, 3.426815
+q=1 s=2 N=19  j=4 ratios for n=1,4: 3.999662, 3.072284  n=2,3 at r=1: 1.731616, 2.419385
+q=1 s=2 N=20  j=4 ratios for n=1,4: 3.999727, 3.094210  n=2,3 at r=1: 1.743136, 2.436710
+q=1 s=3 N=19  j=4 ratios for n=1,4: 3.999662, 2.724934  n=2,3 at r=1: 1.586789, 2.187277
+q=1 s=3 N=20  j=4 ratios for n=1,4: 3.999727, 2.751599  n=2,3 at r=1: 1.603239, 2.207584
+Twelve two-unit scalar roots and all sampled ordering checks passed

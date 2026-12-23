@@ -1,0 +1,19 @@
+Exact split CDF and count checks: 6840
+Peak tours on 6924 mobile up-core words: 11444, exact hop loads passed
+N=3  components=44  zero modes=20  gap/gamma=0.666667
+N=4  components=150  zero modes=42  gap/gamma=0.381966
+N=5  components=484  zero modes=76  gap/gamma=1.000000
+N=6  components=1672  zero modes=158  gap/gamma=1.000000
+N=7  components=5524  zero modes=284  gap/gamma=1.000000
+N=11  n=2  h=1  r=1  block minimum/gamma=2.30603  trial/gamma=2.31378
+N=11  n=2  h=1  r=2  block minimum/gamma=9.11410  trial/gamma=9.23972
+N=12  n=2  h=1  r=1  block minimum/gamma=2.25088  trial/gamma=2.27156
+N=12  n=2  h=1  r=2  block minimum/gamma=8.70221  trial/gamma=9.04737
+N=31  n=2  h=1  r=1  block minimum/gamma=2.07646  trial/gamma=2.07654
+N=31  n=2  h=1  r=2  block minimum/gamma=8.30480  trial/gamma=8.30605
+N=32  n=2  h=1  r=1  block minimum/gamma=2.07346  trial/gamma=2.07373
+N=32  n=2  h=1  r=2  block minimum/gamma=8.29012  trial/gamma=8.29451
+N=19  n=2  h=3  r=1  block minimum/gamma=339.95319  h does not divide r
+N=19  n=2  h=3  r=3  block minimum/gamma=19.20825  trial/gamma=19.26025
+N=20  n=2  h=2  r=1  block minimum/gamma=71.72663  h does not divide r
+N=20  n=2  h=2  r=2  block minimum/gamma=8.48979  trial/gamma=8.52280
